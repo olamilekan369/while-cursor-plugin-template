@@ -1,23 +1,18 @@
 {
-  "name": "cursor-plugin-starters",
+  "name": "while-marketplace",
   "owner": {
-    "name": "Your Org",
-    "email": "plugins@example.com"
+    "name": "Summit Synergies LLC",
+    "email": "info@usewhile.ai"
   },
   "metadata": {
-    "description": "Starter marketplace template for Cursor plugins",
-    "version": "0.1.0"
+    "description": "Official Cursor plugins by Summit Synergies LLC.",
+    "version": "1.0.0"
   },
   "plugins": [
     {
-      "name": "starter-simple",
-      "source": "./plugins/starter-simple",
-      "description": "Minimal plugin with rules and skills only"
-    },
-    {
-      "name": "starter-advanced",
+      "name": "while",
       "source": "./plugins/starter-advanced",
-      "description": "Full-featured plugin with rules, skills, agents, commands, hooks, and MCP"
+      "description": "While AI-powered customer-service calling and call management."
     }
   ]
 }
