@@ -1,11 +1,11 @@
 {
   "name": "while-marketplace",
   "owner": {
-    "name": "Summit Synergies LLC",
+    "name": "While",
     "email": "info@usewhile.ai"
   },
   "metadata": {
-    "description": "Official Cursor plugins by Summit Synergies LLC.",
+    "description": "Official While plugins for Cursor.",
     "version": "1.0.0"
   },
   "plugins": [
