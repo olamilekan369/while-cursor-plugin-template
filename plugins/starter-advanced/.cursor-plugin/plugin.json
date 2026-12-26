@@ -1,13 +1,19 @@
 {
-  "name": "starter-advanced",
-  "displayName": "Advanced Starter",
-  "version": "0.1.0",
-  "description": "Full-featured Cursor plugin starter with rules, skills, agents, commands, hooks, and MCP.",
+  "name": "while",
+  "displayName": "While",
+  "version": "1.0.0",
+  "description": "Connect Cursor to While's AI-powered customer-service calling platform. Discover supported companies, start calls with consent, check call status, cancel eligible calls, and manage call history.",
   "author": {
-    "name": "Your Org",
-    "email": "plugins@example.com"
+    "name": "Summit Synergies LLC",
+    "email": "info@usewhile.ai"
   },
   "license": "MIT",
-  "keywords": ["cursor", "plugin", "rules", "skills", "agents", "commands", "hooks", "mcp"],
+  "keywords": [
+    "while",
+    "customer-service",
+    "calling",
+    "MCP",
+    "AI"
+  ],
   "logo": "assets/logo.svg"
 }
